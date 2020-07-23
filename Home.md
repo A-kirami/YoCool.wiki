@@ -2,7 +2,7 @@
 > YoCool——美观、可爱、精致的yobot后台主题
 
 ## 了解一下
-- [Hi!YoCool!](https://github.com/A-kirami/YoCool/wiki/Hi!YoCool!)
+- [嗨!YoCool!](https://github.com/A-kirami/YoCool/wiki/Hi!YoCool!)
 
 ## 主题模板
 - [公主冒险](https://github.com/A-kirami/YoCool/wiki/PrincessAdventure)——与公主们展开一场冒险故事吧！
@@ -12,7 +12,7 @@
 ## 开始使用
 - [安装](https://github.com/A-kirami/YoCool/wiki/Install)
 - [自定义](https://github.com/A-kirami/YoCool/wiki/Custom)
-	- [logo](https://github.com/A-kirami/YoCool/wiki/Custom)
+	- [Logo](https://github.com/A-kirami/YoCool/wiki/Custom)
 	- [背景](https://github.com/A-kirami/YoCool/wiki/Custom)
 	- [按钮](https://github.com/A-kirami/YoCool/wiki/Custom)
 
