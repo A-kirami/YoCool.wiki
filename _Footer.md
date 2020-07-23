@@ -1,1 +1,1 @@
-[YoCool](https://github.com/A-kirami/YoCool) - [yobot](https://github.com/pcrbot/yobot) - [HoshinoBot](https://github.com/Ice-Cirno/HoshinoBot) - [pcrbot](https://www.pcrbot.com/) - [pcrlink](https://pcr.botlink.xyz/)
+[YoCool](https://github.com/A-kirami/YoCool) - [Yobot](https://github.com/pcrbot/yobot) - [HoshinoBot](https://github.com/Ice-Cirno/HoshinoBot) - [Pcrbot](https://www.pcrbot.com/) - [PcrLink](https://pcr.botlink.xyz/)
