@@ -8,9 +8,9 @@
 ## 开始使用
 - [安装](https://github.com/A-kirami/YoCool/wiki/Install)
 - [自定义](https://github.com/A-kirami/YoCool/wiki/Custom)
-	- [Logo](https://github.com/A-kirami/YoCool/wiki/Custom)
-	- [背景](https://github.com/A-kirami/YoCool/wiki/Custom)
-	- [按钮](https://github.com/A-kirami/YoCool/wiki/Custom)
+	- [Logo](https://github.com/A-kirami/YoCool/wiki/Custom#logo)
+	- [背景](https://github.com/A-kirami/YoCool/wiki/Custom#%E8%83%8C%E6%99%AF)
+	- [按钮](https://github.com/A-kirami/YoCool/wiki/Custom#%E6%8C%89%E9%92%AE)
 
 ## 贡献名单
 - [代码贡献](https://github.com/A-kirami/YoCool/wiki/Code-Contribution)
