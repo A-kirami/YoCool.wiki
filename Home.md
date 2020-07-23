@@ -5,8 +5,8 @@
 - [Hi!YoCool!](https://github.com/A-kirami/YoCool/wiki/Hi!YoCool!)
 
 ## 主题模板
-- [PrincessAdventure](https://github.com/A-kirami/YoCool/wiki/PrincessAdventure)——与公主们展开一场冒险故事吧！
-- [SweetDreamland](https://github.com/A-kirami/YoCool/wiki/SweetDreamland)——小小甜心大冒险！
+- [公主冒险](https://github.com/A-kirami/YoCool/wiki/PrincessAdventure)——与公主们展开一场冒险故事吧！
+- [甜蜜梦境](https://github.com/A-kirami/YoCool/wiki/SweetDreamland)——小小甜心大冒险！
 - 期待更多……
 
 ## 开始使用
