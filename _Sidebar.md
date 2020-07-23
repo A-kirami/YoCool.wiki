@@ -1,7 +1,7 @@
 ## 了解一下
 - [项目介绍](https://github.com/A-kirami/YoCool)
 
-##主题模板
+## 主题模板
 - [PrincessAdventure](https://github.com/A-kirami/YoCool)
 - [SweetDreamland](https://github.com/A-kirami/YoCool)
 
