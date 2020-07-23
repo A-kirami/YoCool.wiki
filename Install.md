@@ -2,12 +2,12 @@
 
 ### 要求
 
-yobot需为**插件版**或**源码版**，**便携版暂无法安装使用**
-> [yobot Windows 源码版安装](http://yobot.win/install/Windows-source/)
+Yobot需为**插件版**或**源码版**，**便携版暂无法安装使用**
+> [Yobot Windows 源码版安装](http://yobot.win/install/Windows-source/)
 
-> [yobot Linux 源码版安装](http://yobot.win/install/Linux-source/)
+> [Yobot Linux 源码版安装](http://yobot.win/install/Linux-source/)
 
-> [yobot 插件版安装](http://yobot.win/install/nonebot-plugin/)
+> [Yobot 插件版安装](http://yobot.win/install/nonebot-plugin/)
 
 ### 安装
 > 安装前请先备份``yobot\src\client\public``文件夹中的全部文件，以防出现意外问题
