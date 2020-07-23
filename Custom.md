@@ -3,7 +3,7 @@
 
 ### Logo
 - 修改Logo图片
-> 打开**static\yocool\css**目录下的**style.css**，找到_**.logo**_，将图片链接修改为自己的BotLogo或网页Logo图片地址
+> 打开**static\yocool\css**目录下的**style.css**，找到.logo，将图片链接修改为自己的BotLogo或网页Logo图片地址
 ```CSS
 .logo {
 ……
