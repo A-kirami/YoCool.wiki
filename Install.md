@@ -17,3 +17,5 @@ yobot需为**插件版**或**源码版**，**便携版暂无法安装使用**
 
 ### 使用
 > 无需重启，即时生效
+
+> 最后记得[修改你的logo与链接](https://github.com/A-kirami/YoCool/wiki/Custom#logo)
