@@ -1,9 +1,9 @@
 ## 了解一下
-- [Hi!YoCool!](https://github.com/A-kirami/YoCool/wiki/Hi!YoCool!)
+- [嗨!YoCool!](https://github.com/A-kirami/YoCool/wiki/Hi!YoCool!)
 
 ## 主题模板
-- [PrincessAdventure](https://github.com/A-kirami/YoCool/wiki/PrincessAdventure)
-- [SweetDreamland](https://github.com/A-kirami/YoCool/wiki/SweetDreamland)
+- [公主冒险](https://github.com/A-kirami/YoCool/wiki/PrincessAdventure)
+- [甜蜜梦境](https://github.com/A-kirami/YoCool/wiki/SweetDreamland)
 
 ## 开始使用
 - [安装](https://github.com/A-kirami/YoCool/wiki/Install)
