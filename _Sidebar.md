@@ -8,7 +8,7 @@
 ## 开始使用
 - [安装](https://github.com/A-kirami/YoCool/wiki/Install)
 - [自定义](https://github.com/A-kirami/YoCool/wiki/Custom)
-	- [logo](https://github.com/A-kirami/YoCool/wiki/Custom)
+	- [Logo](https://github.com/A-kirami/YoCool/wiki/Custom)
 	- [背景](https://github.com/A-kirami/YoCool/wiki/Custom)
 	- [按钮](https://github.com/A-kirami/YoCool/wiki/Custom)
 
