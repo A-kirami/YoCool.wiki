@@ -20,4 +20,4 @@ Yobot需为**插件版**或**源码版**，**便携版暂无法安装使用**
 
 **特别注意！以下部分需要你手动修改**
 1. [顶部logo与链接](https://github.com/A-kirami/YoCool/wiki/Custom#logo)
-2. 如果你的Yobot版本在V3.6.3或以上，你需要打开``\template\user.html``，将V3.6.2的部分注释掉，同时V3.6.3的部分去除注释
+2. 如果你的Yobot版本在V3.6.3或以上，你需要打开``\template\user.html``，将V3.6.2的部分注释掉，同时去除V3.6.3部分的注释
