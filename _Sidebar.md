@@ -3,6 +3,7 @@
 
 ## 主题模板
 - [公主冒险](https://github.com/A-kirami/YoCool/wiki/PrincessAdventure)
+- [公主冒险：重构](https://github.com/A-kirami/YoCool/wiki/PrincessAdventureRe:Dive)
 - [甜蜜梦境](https://github.com/A-kirami/YoCool/wiki/SweetDreamland)
 
 ## 开始使用
