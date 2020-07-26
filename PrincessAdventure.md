@@ -7,11 +7,14 @@
 * 随机三色，橙黑绿御三家
 * 动态Q版小人，可爱的管理面板
 * 微调按钮布局，实用美观两全法
+* 移动端适配优化，手机使用如此简单
 
 ### 效果展示
-![TIM截图20200725170244.png](https://i.loli.net/2020/07/25/Vn9tezyA7dH6c5P.png)
-![TIM截图20200725170145.png](https://i.loli.net/2020/07/25/jds8Fb5LayMDCV4.png)
-![TIM截图20200725170221.png](https://i.loli.net/2020/07/25/V4WbqU7lSkJHTAF.png)
+<img src="https://i.loli.net/2020/07/25/Vn9tezyA7dH6c5P.png" width="60%">
+<img src="https://i.loli.net/2020/07/27/j4kX5psvM9QxEhS.png" width="60%">
+<img src="https://i.loli.net/2020/07/25/V4WbqU7lSkJHTAF.png" width="60%"><br>
+<img src="https://i.loli.net/2020/07/27/GKLQos3C1xyRBdu.png" width="25%"><br>
+<img src="https://i.loli.net/2020/07/27/X3eqn1ZHsPEIQFy.png" width="60%">
 
 ### 示例网站
 > [PrincessAdventure公主冒险](https://pcr.botlink.xyz/demo/yocool/princessadventure/)
