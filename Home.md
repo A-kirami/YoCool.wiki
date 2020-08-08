@@ -6,6 +6,7 @@
 
 ## 主题模板
 - [公主冒险](https://github.com/A-kirami/YoCool/wiki/PrincessAdventure)——与公主们展开一场冒险故事吧！
+- [轻酷](https://github.com/A-kirami/YoCool/wiki/CoolLite)
 - [公主冒险：重构](https://github.com/A-kirami/YoCool/wiki/PrincessAdventureRe:Dive)
 - [甜蜜梦境](https://github.com/A-kirami/YoCool/wiki/SweetDreamland)——小小甜心大冒险！
 - 期待更多……
