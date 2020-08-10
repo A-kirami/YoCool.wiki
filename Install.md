@@ -33,3 +33,12 @@ Yobot需为**插件版**或**源码版**，**便携版暂无法安装使用**
 </a>
 {% endfor -%}
 ```
+3. Yobot版本3.6.4-rc2或以上特别注意，你还需要打开``\template\user-info.html``
+> 将``第64行``中的
+```HTML
+yobot_user_info_nickname
+```
+修改为
+```HTML
+yobot_user_info_api
+```
