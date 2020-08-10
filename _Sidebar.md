@@ -14,5 +14,7 @@
 	- [背景](https://github.com/A-kirami/YoCool/wiki/Custom#%E8%83%8C%E6%99%AF)
 	- [按钮](https://github.com/A-kirami/YoCool/wiki/Custom#%E6%8C%89%E9%92%AE)
 
+## 更新日志
+- [更新日志](https://github.com/A-kirami/YoCool/wiki/update)
 ## 项目贡献
 - [代码贡献](https://github.com/A-kirami/YoCool/wiki/Code-Contribution)
