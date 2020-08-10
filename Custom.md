@@ -24,9 +24,5 @@ background: url("logo图片地址")
 <div class="logo"><a class="url" href="https://pcr.botlink.xyz/"></a></div>
 ```
 
-### 背景
-- 修改背景颜色
-- 修改透明遮罩
-
-### 按钮
-- 修改按钮颜色
+### 配色
+打开**static\yocool\css\colors**目录下的**scheme.css**，参照代码注释，修改调整为你喜欢的颜色
