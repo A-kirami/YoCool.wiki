@@ -16,5 +16,6 @@
 
 ## 更新日志
 - [更新日志](https://github.com/A-kirami/YoCool/wiki/update)
+
 ## 项目贡献
 - [代码贡献](https://github.com/A-kirami/YoCool/wiki/Code-Contribution)
