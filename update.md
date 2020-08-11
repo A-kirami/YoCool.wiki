@@ -1,6 +1,6 @@
 # 更新日志
 
-【PrincessAdventure】2020.8.11 add
+## 【PrincessAdventure】2020.8.11 add
 1. 修复了手机端出刀表伤害数字不可见的问题
 2. 优化了手机端出刀表数字显示上限
 3. 修复了Excel导出时，缺少成员昵称的问题
