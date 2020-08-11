@@ -21,11 +21,21 @@ Yobot需为**插件版**或**源码版**，**便携版暂无法安装使用**
 **特别注意！以下部分需要你手动修改**
 1. [顶部logo与链接](https://github.com/A-kirami/YoCool/wiki/Custom#logo)
 2. 如果你的Yobot版本在**V3.6.3或以上**，你需要打开``\template\user.html``
-> 将``第75行``修改为
+> 将``第91行``中的
+```HTML
+{% if user.clan_group_id is none -%}
+```
+修改为
 ```HTML
 {% if not clan_groups -%}
 ```
-> 将``第81、82、83行``修改为
+> 将``第97、98、99行``中的
+```HTML
+<a href="{{ url_for('yobot_clan', group_id=user.clan_group_id) }}">
+<el-button type="primary" style="margin: 1%;">我的公会</el-button>
+</a>
+```
+修改为
 ```HTML
 {% for group in clan_groups -%}
 <a href="{{ url_for('yobot_clan', group_id=group['group_id']) }}">
@@ -34,7 +44,7 @@ Yobot需为**插件版**或**源码版**，**便携版暂无法安装使用**
 {% endfor -%}
 ```
 3. Yobot版本**3.6.4-rc2或以上**特别注意，你还需要打开``\template\user-info.html``
-> 将``第64行``中的
+> 将``第85行``中的
 ```HTML
 yobot_user_info_nickname
 ```
