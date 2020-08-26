@@ -16,11 +16,10 @@ Yobot需为**插件版**或**源码版**，**便携版暂无法安装使用**
 3. 将文件夹直接粘贴覆盖
 
 ### 使用
-> 无需重启，每次安装更新时，PC端需要``Ctrl+F5``强制刷新缓存，移动端需要清除浏览器缓存
+> 无需重启，初次安装或更新版本时，PC端需要``Ctrl+F5``强制刷新缓存，移动端需要清除浏览器缓存
 
 **特别注意！以下部分需要你手动修改**
-1. [顶部logo与链接](https://github.com/A-kirami/YoCool/wiki/Custom#logo)
-2. 如果你的Yobot版本在**V3.6.3或以上**，你需要打开``\template\user.html``
+1. 如果你的Yobot版本在**V3.6.3或以上**，你需要打开``\template\user.html``
 > 将``第89行``中的
 ```HTML
 {% if user.clan_group_id is none -%}
@@ -43,7 +42,7 @@ Yobot需为**插件版**或**源码版**，**便携版暂无法安装使用**
 </a>
 {% endfor -%}
 ```
-3. Yobot版本**3.6.4-rc2或以上**特别注意，你还需要打开``\template\user-info.html``
+2. Yobot版本**3.6.4-rc2或以上**特别注意，你还需要打开``\template\user-info.html``
 > 将``第85行``中的
 ```HTML
 yobot_user_info_nickname
