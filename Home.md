@@ -14,6 +14,7 @@
 ## 开始使用
 - [安装](https://github.com/A-kirami/YoCool/wiki/Install)
 - [自定义](https://github.com/A-kirami/YoCool/wiki/Custom)
+	- [CDN](https://github.com/A-kirami/YoCool/wiki/Custom#cdn)
 	- [单公会](https://github.com/A-kirami/YoCool/wiki/Custom#%E5%8D%95%E5%85%AC%E4%BC%9A)
 	- [Logo](https://github.com/A-kirami/YoCool/wiki/Custom#logo)
 	- [配色](https://github.com/A-kirami/YoCool/wiki/Custom#%E9%85%8D%E8%89%B2)
