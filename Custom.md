@@ -8,6 +8,7 @@
 - style.css前缀为css
   - 配色css文件scheme的前缀为css/colors/
 - JS文件无前缀
+
 确保路径前缀一致后，直接替换cdn加速域名即可
 
 ### 单公会
