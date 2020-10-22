@@ -1,6 +1,15 @@
 ##  自定义
 ——定义属于你自己的YoCool！
 
+### CDN
+建议有能力的更换自己的CDN站点来加速静态资源  
+命名规则注意：
+- 图片文件以前缀为image/
+- style.css前缀为css
+  - 配色css文件scheme的前缀为css/colors/
+- JS文件无前缀
+确保路径前缀一致后，直接替换cdn加速域名即可
+
 ### 单公会
 此项修改可以在主页上仅显示一个公会
 > 打开**template**目录下的**user.html**
@@ -63,4 +72,5 @@ background: url("logo图片地址")
 ```
 
 ### 配色
+此项修改可以变更大部分样式颜色
 打开**static\yocool\css\colors**目录下的**scheme.css**，参照代码注释，修改调整为你喜欢的颜色
