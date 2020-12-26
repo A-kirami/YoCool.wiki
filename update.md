@@ -1,5 +1,13 @@
 # 更新日志
 
+## 【PrincessAdventure】2020.12.26
+1. 适配yobotv3.6.8
+2. 更换CDN源
+
+## 【PrincessAdventure】2020.11.2
+1. 调整了部分美术素材
+2. 取消了用户面板页的公会按钮长度限制
+
 ## 【PrincessAdventure】2020.10.18
 1. 全面适配yobot3.6.5版本
 2. 会战面板页适配高分屏
