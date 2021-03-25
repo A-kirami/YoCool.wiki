@@ -1,5 +1,10 @@
 # 更新日志
 
+## 【PrincessAdventure】2021.3.26
+1. 增加了用户引导提示
+2. 增加了侧边帮助栏
+3. 适配yobotv3.6.11
+
 ## 【PrincessAdventure】2020.12.26
 1. 适配yobotv3.6.8
 2. 更换CDN源
