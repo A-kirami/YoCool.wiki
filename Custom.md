@@ -72,3 +72,11 @@ background: url("logo图片地址")
 ### 配色
 此项修改可以变更大部分样式颜色
 打开**static\yocool\css\colors**目录下的**scheme.css**，参照代码注释，修改调整为你喜欢的颜色
+
+### 侧边帮助
+打开**static\yocool\html**目录下的**help.html**，参照以下格式修改
+```HTML
+<div class="body">
+    <p><a href="这个问题的帮助链接">这里是问题</a></p>
+</div>
+```
