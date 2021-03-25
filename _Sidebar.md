@@ -14,6 +14,7 @@
 	- [单公会](https://github.com/A-kirami/YoCool/wiki/Custom#%E5%8D%95%E5%85%AC%E4%BC%9A)
 	- [Logo](https://github.com/A-kirami/YoCool/wiki/Custom#logo)
 	- [配色](https://github.com/A-kirami/YoCool/wiki/Custom#%E9%85%8D%E8%89%B2)
+	- [侧边帮助](https://github.com/A-kirami/YoCool/wiki/Custom#%E4%BE%A7%E8%BE%B9%E5%B8%AE%E5%8A%A9)
 
 ## 更新日志
 - [更新日志](https://github.com/A-kirami/YoCool/wiki/update)
