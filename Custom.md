@@ -77,6 +77,6 @@ background: url("logo图片地址")
 打开**static\yocool\html**目录下的**help.html**，参照以下格式修改
 ```HTML
 <div class="body">
-    <p><a href="这个问题的帮助链接">这里是问题</a></p>
+    <p><a target="_blank" href="这个问题的帮助链接">这里是问题</a></p>
 </div>
 ```
