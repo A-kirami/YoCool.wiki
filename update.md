@@ -1,5 +1,8 @@
 # 更新日志
 
+## 【PrincessAdventure】2021.5.26
+1. 新增主题：Origin源生
+
 ## 【PrincessAdventure】2021.5.20
 1. 调整了查刀页面的布局和样式
 2. 修复了删除成员按钮的弹出层层级错误的问题
