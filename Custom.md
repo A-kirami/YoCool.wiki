@@ -56,7 +56,13 @@ background: url("logo图片地址")
 ……
 }
 ```
-> 或者直接替换**static\yocool\images\logo.png**，图片尺寸和文件名需保持不变
+> 修改完成后，将每个页面的
+
+    <link rel="stylesheet" href="https://yocool.pcrlink.cn/princessadventure/style.(版本号).css">
+
+修改为
+
+    <link rel="stylesheet" href="{{ url_for('yobot_static', filename='yocool/css/style.(版本号).css') }}">
 
 - 修改logo的链接地址
 > 打开**template\clan**目录下的html文件，将logo一行中的网页地址替换为自己的主页链接
@@ -70,8 +76,11 @@ background: url("logo图片地址")
 ```
 
 ### 配色
-此项修改可以变更大部分样式颜色
-打开**static\yocool\css\colors**目录下的**scheme.css**，参照代码注释，修改调整为你喜欢的颜色
+由于目前使用CDN，修改此项可能较为复杂，因此不在此提供修复方法
+
+<s>此项修改可以变更大部分样式颜色</s>
+
+<s>打开**static\yocool\css\colors**目录下的**scheme.css**，参照代码注释，修改调整为你喜欢的颜色</s>
 
 ### 侧边帮助
 打开**static\yocool\html**目录下的**help.html**，参照以下格式修改
